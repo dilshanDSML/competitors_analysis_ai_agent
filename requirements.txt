@@ -1,0 +1,19 @@
+streamlit>=1.32.0
+python-dotenv>=1.0.0
+
+# LangChain core + community tools
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+
+# Groq LLM integration
+langchain-groq>=0.1.5
+
+# Web search — pinned to a known-working version.
+# The underlying library was renamed from duckduckgo-search to ddgs upstream,
+# so both are listed to cover whichever one your installed langchain_community checks for.
+duckduckgo-search==6.3.7
+ddgs>=9.0.0
+
+# PDF report generation
+fpdf2>=2.7.9
